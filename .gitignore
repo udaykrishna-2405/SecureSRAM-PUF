@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.claude/
+
+# Measurement data = the chips' PUF fingerprints (secret). Never commit.
+dumps/
+puf.db
+synthetic/
+*.db

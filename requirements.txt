@@ -1,0 +1,8 @@
+streamlit>=1.40
+plotly>=5.20
+numpy>=1.26
+pyserial>=3.5
+pandas>=2.0
+pytest>=8.0
+# Optional: enables PNG export of charts (HTML export works without it)
+kaleido>=0.2.1
